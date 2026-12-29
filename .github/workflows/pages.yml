@@ -1,0 +1,89 @@
+name: Deploy Interactive Audit Reports & CISO Brief to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  build-showcase:
+    name: Execute Live API & Host Audits and Build Static Portal
+    runs-on: ubuntu-24.04
+    outputs:
+      pages_enabled: ${{ steps.pages_check.outputs.enabled }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Ensure unprivileged user namespaces are enabled on Ubuntu 24.04 runner
+        run: |
+          if [ -f /proc/sys/kernel/apparmor_restrict_unprivileged_userns ]; then
+            sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+          fi
+
+      - name: Install Rust stable toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Cargo registry & build artifacts
+        uses: Swatinem/rust-cache@v2
+
+      - name: Build adamant-capsule & generate GitHub Pages interactive portal
+        run: |
+          cargo build --bin adamant-capsule
+          cargo run --bin adamant-pages-gen -- --out-dir ./gh-pages-dist
+
+      - name: Publish live Platinum scorecard summary to GitHub Actions Job Summary
+        run: |
+          cat ./gh-pages-dist/reports/api-platinum-100/github-summary.md >> "$GITHUB_STEP_SUMMARY"
+          cat ./gh-pages-dist/reports/host-ubuntu-adamant-strip-100/github-summary.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Check whether GitHub Pages is enabled in repository settings
+        id: pages_check
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          STATUS=$(curl -s -o /dev/null -w "%{http_code}" \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/pages")
+          if [ "$STATUS" = "200" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            {
+              echo ""
+              echo "> **GitHub Pages Ready to Enable:** Static portal built and verified in \`./gh-pages-dist\`. To publish live at \`https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/\`, open **Settings -> Pages -> Build and deployment -> Source: GitHub Actions**."
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Configure GitHub Pages
+        if: steps.pages_check.outputs.enabled == 'true'
+        uses: actions/configure-pages@v6
+
+      - name: Upload static site artifact
+        if: steps.pages_check.outputs.enabled == 'true'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ./gh-pages-dist
+
+  deploy-pages:
+    name: Deploy to GitHub Pages
+    needs: build-showcase
+    if: needs.build-showcase.outputs.pages_enabled == 'true'
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

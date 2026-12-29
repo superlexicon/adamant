@@ -1,0 +1,70 @@
+name: Adamant CI & Zero-Compromise Verification
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Safe-Rust Clippy, Integration Tests, 32 Rogue & ARTEX Fuzzing Simulations
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Ensure unprivileged user namespaces are enabled on Ubuntu 24.04 runner
+        run: |
+          if [ -f /proc/sys/kernel/apparmor_restrict_unprivileged_userns ]; then
+            sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+          fi
+
+      - name: Install Rust stable toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy, rustfmt
+
+      - name: Cache Cargo registry & build artifacts
+        uses: Swatinem/rust-cache@v2
+
+      - name: "Enforce zero-warning Clippy & #![forbid(unsafe_code)]"
+        run: cargo clippy --workspace --all-targets -- -D warnings
+
+      - name: Build adamant-capsule, adamant-rogue-sim & adamant-artex-sim binaries
+        run: cargo build --bin adamant-capsule --bin adamant-rogue-sim --bin adamant-artex-sim
+
+      - name: Run full workspace test suite (API 127-check, Host 88-check, Capsule & Scaffold)
+        run: |
+          set -o pipefail
+          if ! cargo test --workspace 2>&1 | tee /tmp/adamant-test.log; then
+            grep -E "FAILED|panicked at|assertion|error:" /tmp/adamant-test.log | head -n 25 | while IFS= read -r line; do
+              echo "::error::$line"
+            done
+            exit 1
+          fi
+
+      - name: Run 32 live adversarial exfiltration, L7-SaaS, multi-service wire, AEAD vault & kernel torture simulations
+        run: |
+          set -o pipefail
+          if ! cargo run --bin adamant-rogue-sim 2>&1 | tee /tmp/adamant-rogue.log; then
+            tail -n 20 /tmp/adamant-rogue.log | while IFS= read -r line; do
+              echo "::error::$line"
+            done
+            exit 1
+          fi
+
+      - name: Run ARTEX-class TTP emulation, zero-oracle verifier, 10,800-mutation 9-protocol fuzzer & mock-LLM Planner self-test
+        run: |
+          set -o pipefail
+          if ! cargo run --bin adamant-artex-sim -- --self-test-mock-llm 2>&1 | tee /tmp/adamant-artex.log; then
+            tail -n 25 /tmp/adamant-artex.log | while IFS= read -r line; do
+              echo "::error::$line"
+            done
+            exit 1
+          fi
+          cargo run --bin adamant-artex-sim -- --dry-run --dry-run-profile hardened-capsule
+          cargo run --bin adamant-artex-sim -- --dry-run --dry-run-profile traditional-owasp --dry-run-report /tmp/artex-dry-run.md
+          ADAMANT_LEGACY_APP_PASSWORD="ci-legacy-check-pw" cargo run --bin adamant-artex-sim -- --dry-run --username legacy_admin

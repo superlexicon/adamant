@@ -1,0 +1,416 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 6899 >>
+stream
+q 0.070 0.100 0.180 rg 0.0 560.0 792.0 52.0 re f Q
+BT /F2 12 Tf 1.000 1.000 1.000 rg 32.0 589.0 Td (ADAMANT  |  ENTERPRISE CISO & GLOBAL REGULATORY COMPLIANCE BRIEF) Tj ET
+BT /F1 9 Tf 0.700 0.800 0.950 rg 32.0 573.0 Td (Executive Thesis, Live SQLite Benchmark Proof \(0 vs 58 vs 100\) & 7-Layer Hermetic Containment) Tj ET
+q 0.800 0.840 0.900 RG 0.70 w 32.0 26.0 m 760.0 26.0 l S Q
+BT /F1 8 Tf 0.380 0.440 0.540 rg 32.0 13.0 Td (SOC 2 Type II  |  PCI-DSS v4.0.1  |  ISO/IEC 27001:2022  |  HIPAA  |  EU DORA  |  FedRAMP High \(NIST 800-53 r5\)  |  NIST 800-207) Tj ET
+BT /F2 8 Tf 0.250 0.300 0.400 rg 717.0 13.0 Td (Page 1 of 3) Tj ET
+q 0.960 0.970 0.990 rg 32.0 488.0 174.0 56.0 re f Q
+q 0.820 0.860 0.920 RG 0.8 w 32.0 488.0 174.0 56.0 re S Q
+BT /F2 7.5 Tf 0.380 0.440 0.550 rg 42.0 530.0 Td (CONTINUOUS EVIDENCE) Tj ET
+BT /F2 12.5 Tf 0.100 0.350 0.780 rg 42.0 512.0 Td (215 Automated Controls) Tj ET
+BT /F1 7.5 Tf 0.300 0.360 0.460 rg 42.0 497.0 Td (127 API + 88 Host \(SARIF 2.1.0 & JSON\)) Tj ET
+q 0.960 0.970 0.990 rg 216.0 488.0 174.0 56.0 re f Q
+q 0.820 0.860 0.920 RG 0.8 w 216.0 488.0 174.0 56.0 re S Q
+BT /F2 7.5 Tf 0.380 0.440 0.550 rg 226.0 530.0 Td (OWASP-PASS RESIDUAL GAP) Tj ET
+BT /F2 12.5 Tf 0.720 0.420 0.040 rg 226.0 512.0 Td (58 / 100 \(Bronze\)) Tj ET
+BT /F1 7.5 Tf 0.300 0.360 0.460 rg 226.0 497.0 Td (Exposes bearer replay & east-west plaintext) Tj ET
+q 0.960 0.970 0.990 rg 400.0 488.0 174.0 56.0 re f Q
+q 0.820 0.860 0.920 RG 0.8 w 400.0 488.0 174.0 56.0 re S Q
+BT /F2 7.5 Tf 0.380 0.440 0.550 rg 410.0 530.0 Td (LEGACY REMEDIATION) Tj ET
+BT /F2 12.5 Tf 0.080 0.500 0.240 rg 410.0 512.0 Td (0 Code Changes) Tj ET
+BT /F1 7.5 Tf 0.300 0.360 0.460 rg 410.0 497.0 Td (Wrap Node, Python, Java & Rust in Capsule) Tj ET
+q 0.960 0.970 0.990 rg 584.0 488.0 174.0 56.0 re f Q
+q 0.820 0.860 0.920 RG 0.8 w 584.0 488.0 174.0 56.0 re S Q
+BT /F2 7.5 Tf 0.380 0.440 0.550 rg 594.0 530.0 Td (CRITICAL BREACH GATE) Tj ET
+BT /F2 12.5 Tf 0.720 0.120 0.120 rg 594.0 512.0 Td (<= 49 / 100 Hard Cap) Tj ET
+BT /F1 7.5 Tf 0.300 0.360 0.460 rg 594.0 497.0 Td (Active auth/BOLA/DLP breach forces FAIL) Tj ET
+BT /F2 11 Tf 0.080 0.110 0.180 rg 32.0 466.0 Td (1. Executive Risk Thesis: Why 'Passing OWASP' Fails Modern Regulatory Mandates) Tj ET
+BT /F1 8.8 Tf 0.180 0.230 0.320 rg 32.0 450.0 Td (Conventional API and cloud security tools grade against a compromised baseline: static Bearer tokens remain replayable) Tj ET
+BT /F1 8.8 Tf 0.180 0.230 0.320 rg 32.0 438.0 Td (across sessions \(failing FedRAMP AU-10 non-repudiation\), TLS terminates at edge load balancers leaving ePHI/PAN JSON in) Tj ET
+BT /F1 8.8 Tf 0.180 0.230 0.320 rg 32.0 426.0 Td (plaintext across internal networks \(creating HIPAA Sec.164.312\(e\) & EU DORA Art. 9\(2\) exposure\), compromised npm/pip) Tj ET
+BT /F1 8.8 Tf 0.180 0.230 0.320 rg 32.0 414.0 Td (dependencies phone home to external domains, and bloated Ubuntu VMs ship compilers and downloaders. Adamant enforces a) Tj ET
+BT /F1 8.8 Tf 0.180 0.230 0.320 rg 32.0 402.0 Td (strict 100/100 cryptographic and kernel-isolated standard in 100% safe Rust.) Tj ET
+BT /F2 11 Tf 0.080 0.110 0.180 rg 32.0 388.0 Td (2. Measured Three-Tier SQLite Benchmark \(adamant-sqlite-bench\)) Tj ET
+q 0.120 0.170 0.280 rg 32.0 366.0 728.0 18.0 re f Q
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 40.0 372.0 Td (Evaluated Application Tier) Tj ET
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 270.0 372.0 Td (Score & Verdict) Tj ET
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 435.0 372.0 Td (Measured Architectural & Compliance Findings) Tj ET
+q 0.980 0.990 1.000 rg 32.0 320.0 728.0 46.0 re f Q
+q 0.850 0.880 0.930 RG 0.8 w 32.0 320.0 728.0 46.0 re S Q
+BT /F2 8.5 Tf 0.080 0.110 0.180 rg 40.0 352.0 Td (1. Adamant Boilerplate + Capsule Sandbox) Tj ET
+BT /F3 8.5 Tf 0.080 0.500 0.240 rg 270.0 352.0 Td (100 / 100 PLATINUM) Tj ET
+BT /F1 8.0 Tf 0.200 0.250 0.350 rg 435.0 353.0 Td (Ed25519 mutual signing + replay nonces,) Tj ET
+BT /F1 8.0 Tf 0.200 0.250 0.350 rg 435.0 342.0 Td (X25519-ChaCha20-Poly1305 payloads, parameterized SQLite inside) Tj ET
+BT /F1 8.0 Tf 0.200 0.250 0.350 rg 435.0 331.0 Td (airgapped CLONE_NEWNET + Landlock.) Tj ET
+q 0.980 0.990 1.000 rg 32.0 262.0 728.0 58.0 re f Q
+q 0.850 0.880 0.930 RG 0.8 w 32.0 262.0 728.0 58.0 re S Q
+BT /F2 8.5 Tf 0.080 0.110 0.180 rg 40.0 306.0 Td (2. 'Traditionally Secure' OWASP-Pass API) Tj ET
+BT /F3 8.5 Tf 0.720 0.420 0.040 rg 270.0 306.0 Td (58 / 100 BRONZE) Tj ET
+BT /F1 8.0 Tf 0.200 0.250 0.350 rg 435.0 307.0 Td (0 OWASP breaches \(valid Bearer auth, parameterized SQL,) Tj ET
+BT /F1 8.0 Tf 0.200 0.250 0.350 rg 435.0 296.0 Td (RBAC/BOLA, clean DTOs\), yet loses 42 pts: Bearer replay \(-16\),) Tj ET
+BT /F1 8.0 Tf 0.200 0.250 0.350 rg 435.0 285.0 Td (plaintext JSON \(-10\), 2MB buffer \(-7\), open inputs \(-7\), no) Tj ET
+BT /F1 8.0 Tf 0.200 0.250 0.350 rg 435.0 274.0 Td (Idempotency-Key \(-7\), no egress cage \(-3\).) Tj ET
+q 0.980 0.990 1.000 rg 32.0 216.0 728.0 46.0 re f Q
+q 0.850 0.880 0.930 RG 0.8 w 32.0 216.0 728.0 46.0 re S Q
+BT /F2 8.5 Tf 0.080 0.110 0.180 rg 40.0 248.0 Td (3. Unprotected Legacy SQLite API) Tj ET
+BT /F3 8.5 Tf 0.720 0.120 0.120 rg 270.0 248.0 Td (0 / 100 FAIL \(CAPPED\)) Tj ET
+BT /F1 8.0 Tf 0.200 0.250 0.350 rg 435.0 249.0 Td (Fails 20 critical gates \(raw SQL concatenation, leaked) Tj ET
+BT /F1 8.0 Tf 0.200 0.250 0.350 rg 435.0 238.0 Td (password_hash/keys, integer ID BOLA\). Wrapping unmodified in) Tj ET
+BT /F1 8.0 Tf 0.200 0.250 0.350 rg 435.0 227.0 Td (adamant-capsule lifts to 100/100.) Tj ET
+BT /F2 11 Tf 0.080 0.110 0.180 rg 32.0 198.0 Td (3. Five Interlocking Tools Unified by One Declarative Contract \(adamant.toml\)) Tj ET
+BT /F3 8.5 Tf 0.100 0.320 0.720 rg 40.0 182.0 Td (adamant-api-audit) Tj ET
+BT /F1 8.3 Tf 0.180 0.230 0.320 rg 160.0 182.0 Td (Standalone 13-pillar, 127-rule 100-point API auditor exporting CI-blocking SARIF 2.1.0 & JSON evidence.) Tj ET
+BT /F3 8.5 Tf 0.100 0.320 0.720 rg 40.0 167.0 Td (adamant-capsule) Tj ET
+BT /F1 8.3 Tf 0.180 0.230 0.320 rg 160.0 167.0 Td (Rootless Linux process exoskeleton \(CLONE_NEWNET + Landlock + Postgres v3 SQL AST wire firewall + TLS SNI egress gate + PKI/AEAD proxy\).) Tj ET
+BT /F3 8.5 Tf 0.100 0.320 0.720 rg 40.0 152.0 Td (adamant-scaffold) Tj ET
+BT /F1 8.3 Tf 0.180 0.230 0.320 rg 160.0 152.0 Td (Prescriptive zero-escape-hatch API generators \(Rust, Node 24 TypeScript, Python + AST gate, Java/Quarkus + ArchUnit\).) Tj ET
+BT /F3 8.5 Tf 0.100 0.320 0.720 rg 40.0 137.0 Td (adamant-strip) Tj ET
+BT /F1 8.3 Tf 0.180 0.230 0.320 rg 160.0 137.0 Td (Transitive dpkg dependency-closure Ubuntu stripper, 99-adamant.conf sysctl/modprobe hardener & default-drop in+out nftables generator.) Tj ET
+BT /F3 8.5 Tf 0.100 0.320 0.720 rg 40.0 122.0 Td (adamant-host-audit) Tj ET
+BT /F1 8.3 Tf 0.180 0.230 0.320 rg 160.0 122.0 Td (Standalone 10-pillar, 88-rule 100-point Linux host auditor inspecting /proc, open ports, wildcard binds & active outbound sockets.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 11521 >>
+stream
+q 0.070 0.100 0.180 rg 0.0 560.0 792.0 52.0 re f Q
+BT /F2 12 Tf 1.000 1.000 1.000 rg 32.0 589.0 Td (ADAMANT  |  ENTERPRISE CISO & GLOBAL REGULATORY COMPLIANCE BRIEF) Tj ET
+BT /F1 9 Tf 0.700 0.800 0.950 rg 32.0 573.0 Td (Application API Layer \(adamant-api-audit\): 100-Point Global Regulatory Cross-Walk) Tj ET
+q 0.800 0.840 0.900 RG 0.70 w 32.0 26.0 m 760.0 26.0 l S Q
+BT /F1 8 Tf 0.380 0.440 0.540 rg 32.0 13.0 Td (SOC 2 Type II  |  PCI-DSS v4.0.1  |  ISO/IEC 27001:2022  |  HIPAA  |  EU DORA  |  FedRAMP High \(NIST 800-53 r5\)  |  NIST 800-207) Tj ET
+BT /F2 8 Tf 0.250 0.300 0.400 rg 717.0 13.0 Td (Page 2 of 3) Tj ET
+q 0.120 0.170 0.280 rg 32.0 524.0 728.0 19.0 re f Q
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 36.0 530.0 Td (API Security Pillar [Rules]) Tj ET
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 202.0 530.0 Td (Pts) Tj ET
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 228.0 530.0 Td (SOC 2) Tj ET
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 296.0 530.0 Td (PCI 4.0.1) Tj ET
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 372.0 530.0 Td (ISO 27001) Tj ET
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 456.0 530.0 Td (HIPAA) Tj ET
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 552.0 530.0 Td (EU DORA) Tj ET
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 638.0 530.0 Td (FedRAMP High \(800-53\)) Tj ET
+q 0.985 0.990 1.000 rg 32.0 496.6 728.0 27.4 re f Q
+q 0.850 0.880 0.930 RG 0.8 w 32.0 496.6 728.0 27.4 re S Q
+BT /F2 7.1 Tf 0.080 0.110 0.180 rg 36.0 513.0 Td (P1: PKI Request & Response) Tj ET
+BT /F1 7.1 Tf 0.080 0.110 0.180 rg 36.0 503.8 Td (Signing [PKI-001..005]) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 202.0 513.0 Td (20) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 228.0 513.0 Td (CC6.1, CC6.2) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 513.0 Td (Req 8.3.2,) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 503.8 Td (8.6.3, 10.2) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 513.0 Td (A.5.17, A.8.5,) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 503.8 Td (A.8.24) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 513.0 Td (Sec.164.312\(d\),) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 503.8 Td (Sec.164.312\(c\)\(2\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 513.0 Td (Art. 9\(2\), Art.) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 503.8 Td (9\(4\)\(c\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 513.0 Td (IA-3, IA-5\(2\), AU-10) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 503.8 Td (\(Non-Repudiation\)) Tj ET
+q 0.985 0.990 1.000 rg 32.0 460.0 728.0 36.6 re f Q
+q 0.850 0.880 0.930 RG 0.8 w 32.0 460.0 728.0 36.6 re S Q
+BT /F2 7.1 Tf 0.080 0.110 0.180 rg 36.0 485.6 Td (P2: Transport & End-to-End AEAD) Tj ET
+BT /F1 7.1 Tf 0.080 0.110 0.180 rg 36.0 476.4 Td (Payloads [ENC-001..003]) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 202.0 485.6 Td (15) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 228.0 485.6 Td (CC6.7) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 485.6 Td (Req 3.5.1,) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 476.4 Td (4.2.1) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 485.6 Td (A.8.24 \(Use of) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 476.4 Td (Cryptography\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 485.6 Td (Sec.164.312\(e\)\(1\),) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 476.4 Td (Sec.164.312\(e\)\(2\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 467.2 Td (\(ii\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 485.6 Td (Art. 9\(2\) \(Data) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 476.4 Td (in Transit &) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 467.2 Td (Use\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 485.6 Td (SC-8, SC-8\(1\), SC-13) Tj ET
+q 0.985 0.990 1.000 rg 32.0 423.4 728.0 36.6 re f Q
+q 0.850 0.880 0.930 RG 0.8 w 32.0 423.4 728.0 36.6 re S Q
+BT /F2 7.1 Tf 0.080 0.110 0.180 rg 36.0 449.0 Td (P3: Action-Scoped RBAC & BOLA) Tj ET
+BT /F1 7.1 Tf 0.080 0.110 0.180 rg 36.0 439.8 Td (UUID Isolation [RBAC-001..003]) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 202.0 449.0 Td (15) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 228.0 449.0 Td (CC6.1, CC6.3) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 449.0 Td (Req 7.2.1,) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 439.8 Td (7.2.2, 6.2.4) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 449.0 Td (A.5.15, A.8.3) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 439.8 Td (\(Access) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 430.6 Td (Restriction\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 449.0 Td (Sec.164.312\(a\)\(1\),) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 439.8 Td (Sec.164.308\(a\)\(4\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 449.0 Td (Art. 9\(4\)\(c\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 439.8 Td (\(Access) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 430.6 Td (Restriction\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 449.0 Td (AC-3, AC-6 \(Least) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 439.8 Td (Privilege\)) Tj ET
+q 0.985 0.990 1.000 rg 32.0 396.0 728.0 27.4 re f Q
+q 0.850 0.880 0.930 RG 0.8 w 32.0 396.0 728.0 27.4 re S Q
+BT /F2 7.1 Tf 0.080 0.110 0.180 rg 36.0 412.4 Td (P4: Streaming Byte Caps & DoS) Tj ET
+BT /F1 7.1 Tf 0.080 0.110 0.180 rg 36.0 403.2 Td (Governance [DOS-001..004]) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 202.0 412.4 Td (12) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 228.0 412.4 Td (A1.1, CC7.1) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 412.4 Td (Req 6.4.1,) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 403.2 Td (6.4.2) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 412.4 Td (A.8.6 \(Capacity) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 403.2 Td (Management\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 412.4 Td (Sec.164.308\(a\)\(7\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 403.2 Td (\(Availability\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 412.4 Td (Art. 9\(1\), Art.) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 403.2 Td (11 \(Continuity\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 412.4 Td (SC-5 \(Denial-of-Service) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 403.2 Td (Protection\)) Tj ET
+q 0.985 0.990 1.000 rg 32.0 359.4 728.0 36.6 re f Q
+q 0.850 0.880 0.930 RG 0.8 w 32.0 359.4 728.0 36.6 re S Q
+BT /F2 7.1 Tf 0.080 0.110 0.180 rg 36.0 385.0 Td (P5: Closed Schemas, SQL AST &) Tj ET
+BT /F1 7.1 Tf 0.080 0.110 0.180 rg 36.0 375.8 Td (Egress Cage [INP-001..004]) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 202.0 385.0 Td (13) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 228.0 385.0 Td (CC6.6, CC6.8,) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 228.0 375.8 Td (CC8.1) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 385.0 Td (Req 6.2.4,) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 375.8 Td (6.4.2) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 385.0 Td (A.8.26, A.8.28) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 375.8 Td (\(Secure Coding\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 385.0 Td (Sec.164.312\(c\)\(1\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 375.8 Td (\(Data Integrity\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 385.0 Td (Art. 9\(3\), Art.) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 375.8 Td (25 \(Testing\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 385.0 Td (SI-10 \(Input) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 375.8 Td (Validation\), SC-7\(5\),) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 366.6 Td (SC-39) Tj ET
+q 0.985 0.990 1.000 rg 32.0 322.8 728.0 36.6 re f Q
+q 0.850 0.880 0.930 RG 0.8 w 32.0 322.8 728.0 36.6 re S Q
+BT /F2 7.1 Tf 0.080 0.110 0.180 rg 36.0 348.4 Td (P6: Output DTO Projection, DLP) Tj ET
+BT /F1 7.1 Tf 0.080 0.110 0.180 rg 36.0 339.2 Td (& RFC 9457 [DLP-001..003]) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 202.0 348.4 Td (13) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 228.0 348.4 Td (CC6.7, CC7.2) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 348.4 Td (Req 3.4,) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 339.2 Td (6.2.4, 6.5) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 348.4 Td (A.8.12 \(Data) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 339.2 Td (Leakage) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 330.0 Td (Prevention\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 348.4 Td (Sec.164.312\(b\),) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 339.2 Td (Sec.164.312\(e\)\(1\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 348.4 Td (Art. 9\(4\)\(d\),) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 339.2 Td (Art. 10) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 330.0 Td (\(Detection\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 348.4 Td (SI-11 \(Error Handling\),) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 339.2 Td (AC-4 \(Info Flow\)) Tj ET
+q 0.985 0.990 1.000 rg 32.0 286.2 728.0 36.6 re f Q
+q 0.850 0.880 0.930 RG 0.8 w 32.0 286.2 728.0 36.6 re S Q
+BT /F2 7.1 Tf 0.080 0.110 0.180 rg 36.0 311.8 Td (P7: Cryptographic) Tj ET
+BT /F1 7.1 Tf 0.080 0.110 0.180 rg 36.0 302.6 Td (Idempotency-Key Safety) Tj ET
+BT /F1 7.1 Tf 0.080 0.110 0.180 rg 36.0 293.4 Td ([IDEM-001..002]) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 202.0 311.8 Td (7) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 228.0 311.8 Td (PI1.3, PI1.4) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 228.0 302.6 Td (\(Processing) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 228.0 293.4 Td (Integrity\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 311.8 Td (Req 6.2.4) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 302.6 Td (\(Transaction) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 293.4 Td (Integrity\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 311.8 Td (A.8.26) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 302.6 Td (\(Application) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 293.4 Td (Security\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 311.8 Td (Sec.164.312\(c\)\(1\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 302.6 Td (\(ePHI Integrity\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 311.8 Td (Art. 9\(4\)\(e\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 302.6 Td (\(Data) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 293.4 Td (Authenticity\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 311.8 Td (SI-7 \(Software & Info) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 302.6 Td (Integrity\)) Tj ET
+q 0.985 0.990 1.000 rg 32.0 249.6 728.0 36.6 re f Q
+q 0.850 0.880 0.930 RG 0.8 w 32.0 249.6 728.0 36.6 re S Q
+BT /F2 7.1 Tf 0.080 0.110 0.180 rg 36.0 275.2 Td (P8: Verb Allowlist, CORS &) Tj ET
+BT /F1 7.1 Tf 0.080 0.110 0.180 rg 36.0 266.0 Td (Shadow-Route Hygiene) Tj ET
+BT /F1 7.1 Tf 0.080 0.110 0.180 rg 36.0 256.8 Td ([HYG-001..002]) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 202.0 275.2 Td (5) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 228.0 275.2 Td (CC6.6, CC7.1) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 275.2 Td (Req 6.4.1,) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 266.0 Td (11.3) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 275.2 Td (A.8.9, A.8.20) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 266.0 Td (\(Network) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 256.8 Td (Security\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 275.2 Td (Sec.164.312\(a\)\(1\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 275.2 Td (Art. 9\(2\), Art.) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 266.0 Td (24) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 275.2 Td (CM-7 \(Least) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 266.0 Td (Functionality\), SC-7) Tj ET
+BT /F2 8.2 Tf 0.150 0.250 0.450 rg 32.0 233.6 Td (Note: All 8 API pillars also map directly to NIST SP 800-207 Zero-Trust Tenets 2-6 and OMB M-22-09 East-West Payload Encryption mandates.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 9873 >>
+stream
+q 0.070 0.100 0.180 rg 0.0 560.0 792.0 52.0 re f Q
+BT /F2 12 Tf 1.000 1.000 1.000 rg 32.0 589.0 Td (ADAMANT  |  ENTERPRISE CISO & GLOBAL REGULATORY COMPLIANCE BRIEF) Tj ET
+BT /F1 9 Tf 0.700 0.800 0.950 rg 32.0 573.0 Td (Linux Host OS Layer \(adamant-host-audit\): 100-Point Cross-Walk & 30-Day Enterprise Rollout) Tj ET
+q 0.800 0.840 0.900 RG 0.70 w 32.0 26.0 m 760.0 26.0 l S Q
+BT /F1 8 Tf 0.380 0.440 0.540 rg 32.0 13.0 Td (SOC 2 Type II  |  PCI-DSS v4.0.1  |  ISO/IEC 27001:2022  |  HIPAA  |  EU DORA  |  FedRAMP High \(NIST 800-53 r5\)  |  NIST 800-207) Tj ET
+BT /F2 8 Tf 0.250 0.300 0.400 rg 717.0 13.0 Td (Page 3 of 3) Tj ET
+q 0.120 0.170 0.280 rg 32.0 524.0 728.0 19.0 re f Q
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 36.0 530.0 Td (Linux Host Pillar [Rules]) Tj ET
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 202.0 530.0 Td (Pts) Tj ET
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 228.0 530.0 Td (SOC 2) Tj ET
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 296.0 530.0 Td (PCI 4.0.1) Tj ET
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 372.0 530.0 Td (ISO 27001) Tj ET
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 456.0 530.0 Td (HIPAA) Tj ET
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 552.0 530.0 Td (EU DORA) Tj ET
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 638.0 530.0 Td (FedRAMP High \(800-53\)) Tj ET
+q 0.985 0.990 1.000 rg 32.0 487.4 728.0 36.6 re f Q
+q 0.850 0.880 0.930 RG 0.8 w 32.0 487.4 728.0 36.6 re S Q
+BT /F2 7.1 Tf 0.080 0.110 0.180 rg 36.0 513.0 Td (H1: Bare-Bones dpkg Transitive) Tj ET
+BT /F1 7.1 Tf 0.080 0.110 0.180 rg 36.0 503.8 Td (Closure [HOST-PKG-001..003]) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 202.0 513.0 Td (20) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 228.0 513.0 Td (CC6.8, CC7.1) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 513.0 Td (Req 2.2.2,) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 503.8 Td (2.2.4, 6.3.2) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 513.0 Td (A.8.9, A.8.19) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 503.8 Td (\(Software) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 494.6 Td (Install\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 513.0 Td (Sec.164.308\(a\)\(5\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 503.8 Td (\(ii\)\(B\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 513.0 Td (Art. 9\(2\), Art.) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 503.8 Td (9\(4\)\(a\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 513.0 Td (CM-7\(1\) \(Least) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 503.8 Td (Functionality\), CM-11) Tj ET
+q 0.985 0.990 1.000 rg 32.0 450.8 728.0 36.6 re f Q
+q 0.850 0.880 0.930 RG 0.8 w 32.0 450.8 728.0 36.6 re S Q
+BT /F2 7.1 Tf 0.080 0.110 0.180 rg 36.0 476.4 Td (H2: Process Hygiene, Non-Root &) Tj ET
+BT /F1 7.1 Tf 0.080 0.110 0.180 rg 36.0 467.2 Td (Deleted Binaries) Tj ET
+BT /F1 7.1 Tf 0.080 0.110 0.180 rg 36.0 458.0 Td ([HOST-PROC-001..003]) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 202.0 476.4 Td (20) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 228.0 476.4 Td (CC6.3, CC7.2) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 476.4 Td (Req 2.2.2,) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 467.2 Td (7.2.2, 11.5) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 476.4 Td (A.8.2, A.8.16) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 467.2 Td (\(Monitoring\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 476.4 Td (Sec.164.312\(b\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 467.2 Td (\(Audit Controls\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 476.4 Td (Art. 10 \(Anomaly) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 467.2 Td (Detection\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 476.4 Td (AC-6\(2\), SI-4, SI-7) Tj ET
+q 0.985 0.990 1.000 rg 32.0 414.2 728.0 36.6 re f Q
+q 0.850 0.880 0.930 RG 0.8 w 32.0 414.2 728.0 36.6 re S Q
+BT /F2 7.1 Tf 0.080 0.110 0.180 rg 36.0 439.8 Td (H3: Open Ports & Loopback Bind) Tj ET
+BT /F1 7.1 Tf 0.080 0.110 0.180 rg 36.0 430.6 Td (Isolation [HOST-PORT-001..002]) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 202.0 439.8 Td (20) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 228.0 439.8 Td (CC6.6) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 439.8 Td (Req 1.2.1,) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 430.6 Td (1.3.1, 2.2.5) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 439.8 Td (A.8.20, A.8.22) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 430.6 Td (\(Segregation\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 439.8 Td (Sec.164.312\(e\)\(1\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 439.8 Td (Art. 9\(3\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 430.6 Td (\(Network) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 421.4 Td (Isolation\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 439.8 Td (SC-7, CM-7\(1\) \(Port) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 430.6 Td (Restrictions\)) Tj ET
+q 0.985 0.990 1.000 rg 32.0 377.6 728.0 36.6 re f Q
+q 0.850 0.880 0.930 RG 0.8 w 32.0 377.6 728.0 36.6 re S Q
+BT /F2 7.1 Tf 0.080 0.110 0.180 rg 36.0 403.2 Td (H4: Outbound Egress &) Tj ET
+BT /F1 7.1 Tf 0.080 0.110 0.180 rg 36.0 394.0 Td (Default-Drop nftables) Tj ET
+BT /F1 7.1 Tf 0.080 0.110 0.180 rg 36.0 384.8 Td ([HOST-NET-001..002]) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 202.0 403.2 Td (15) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 228.0 403.2 Td (CC6.6, CC7.2) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 403.2 Td (Req 1.3.2) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 394.0 Td (\(Outbound) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 384.8 Td (Restriction\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 403.2 Td (A.8.20, A.8.21,) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 394.0 Td (A.8.12) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 403.2 Td (Sec.164.312\(e\)\(1\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 403.2 Td (Art. 9\(3\), Art.) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 394.0 Td (9\(4\)\(d\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 403.2 Td (SC-7\(5\) \(Deny by Default) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 394.0 Td (/ Egress\)) Tj ET
+q 0.985 0.990 1.000 rg 32.0 341.0 728.0 36.6 re f Q
+q 0.850 0.880 0.930 RG 0.8 w 32.0 341.0 728.0 36.6 re S Q
+BT /F2 7.1 Tf 0.080 0.110 0.180 rg 36.0 366.6 Td (H5: Kernel sysctl & Module) Tj ET
+BT /F1 7.1 Tf 0.080 0.110 0.180 rg 36.0 357.4 Td (Surface Hardening) Tj ET
+BT /F1 7.1 Tf 0.080 0.110 0.180 rg 36.0 348.2 Td ([HOST-KERN-001..002]) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 202.0 366.6 Td (15) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 228.0 366.6 Td (CC7.1) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 366.6 Td (Req 2.2.1) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 357.4 Td (\(Hardening) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 348.2 Td (Baselines\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 366.6 Td (A.8.9) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 357.4 Td (\(Configuration) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 348.2 Td (Management\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 366.6 Td (Sec.164.308\(a\)\(1\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 357.4 Td (\(ii\)\(B\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 366.6 Td (Art. 9\(2\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 366.6 Td (CM-6 \(Configuration) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 357.4 Td (Settings\), SI-16) Tj ET
+q 0.985 0.990 1.000 rg 32.0 313.6 728.0 27.4 re f Q
+q 0.850 0.880 0.930 RG 0.8 w 32.0 313.6 728.0 27.4 re S Q
+BT /F2 7.1 Tf 0.080 0.110 0.180 rg 36.0 330.0 Td (H6: systemd Service Kernel) Tj ET
+BT /F1 7.1 Tf 0.080 0.110 0.180 rg 36.0 320.8 Td (Sandboxing [HOST-SVC-001]) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 202.0 330.0 Td (10) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 228.0 330.0 Td (CC6.1, CC7.1) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 330.0 Td (Req 2.2.1,) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 296.0 320.8 Td (6.4.2) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 372.0 330.0 Td (A.8.9, A.8.18) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 456.0 330.0 Td (Sec.164.312\(a\)\(1\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 552.0 330.0 Td (Art. 9\(4\)\(c\)) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 330.0 Td (SC-39 \(Process) Tj ET
+BT /F3 7.1 Tf 0.080 0.110 0.180 rg 638.0 320.8 Td (Isolation\), AC-6) Tj ET
+BT /F2 10.5 Tf 0.080 0.110 0.180 rg 32.0 293.6 Td (30-Day Non-Disruptive Enterprise Adoption & Assessor Evidence Plan) Tj ET
+q 0.960 0.970 0.990 rg 32.0 254.6 728.0 33.0 re f Q
+q 0.820 0.860 0.920 RG 0.8 w 32.0 254.6 728.0 33.0 re S Q
+BT /F2 8.4 Tf 0.100 0.320 0.720 rg 40.0 274.6 Td (Phase 1 \(Days 1-10\): Wrap Legacy APIs) Tj ET
+BT /F1 7.6 Tf 0.200 0.250 0.350 rg 40.0 263.6 Td (Export SARIF 2.1.0 baselines via adamant-api-audit; wrap existing Node/Python/Java/Rust services in adamant-capsule for) Tj ET
+BT /F1 7.6 Tf 0.200 0.250 0.350 rg 40.0 254.8 Td (immediate 100/100 external enforcement \(PCI 6.4.2, HIPAA Sec.164.312\(e\), DORA Art. 9, FedRAMP AU-10/SC-8\).) Tj ET
+q 0.960 0.970 0.990 rg 32.0 216.6 728.0 33.0 re f Q
+q 0.820 0.860 0.920 RG 0.8 w 32.0 216.6 728.0 33.0 re S Q
+BT /F2 8.4 Tf 0.100 0.320 0.720 rg 40.0 236.6 Td (Phase 2 \(Days 11-20\): Strip Golden VMs) Tj ET
+BT /F1 7.6 Tf 0.200 0.250 0.350 rg 40.0 225.6 Td (Run adamant-strip --dry-run on Ubuntu images to purge compilers/curl/bloat outside the dpkg closure, enforce) Tj ET
+BT /F1 7.6 Tf 0.200 0.250 0.350 rg 40.0 216.8 Td (default-drop in+out nftables, and gate hosts via adamant-host-audit \(FedRAMP CM-7/SC-7\(5\), ISO A.8.9, PCI 2.2.2\).) Tj ET
+q 0.960 0.970 0.990 rg 32.0 178.6 728.0 33.0 re f Q
+q 0.820 0.860 0.920 RG 0.8 w 32.0 178.6 728.0 33.0 re S Q
+BT /F2 8.4 Tf 0.100 0.320 0.720 rg 40.0 198.6 Td (Phase 3 \(Days 21-30\): Paved-Road CI Gate) Tj ET
+BT /F1 7.6 Tf 0.200 0.250 0.350 rg 40.0 187.6 Td (Mandate adamant-scaffold new + verify-source in CI pull requests so unscoped routes, raw SQL strings, or entity leaks) Tj ET
+BT /F1 7.6 Tf 0.200 0.250 0.350 rg 40.0 178.8 Td (fail compilation prior to merge \(ISO A.8.28, SOC 2 CC8.1, DORA Art. 25\).) Tj ET
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000134 00000 n 
+0000000231 00000 n 
+0000000333 00000 n 
+0000000428 00000 n 
+0000000574 00000 n 
+0000007525 00000 n 
+0000007671 00000 n 
+0000019245 00000 n 
+0000019393 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+29319
+%%EOF

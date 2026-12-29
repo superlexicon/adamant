@@ -1,0 +1,20 @@
+[package]
+name = "adamant-host-audit"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "adamant-host-audit"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+hex.workspace = true
+adamant-strip = { path = "../adamant-strip" }
+adamant-protocol = { path = "../adamant-protocol" }
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+uuid.workspace = true

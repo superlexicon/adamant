@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 634" width="920" height="634" role="img" aria-label="32 Live Adversarial Rogue and Capsule Torture Simulations">
+  <rect x="1" y="1" width="918" height="632" rx="14" fill="#0b1120" stroke="#334155" stroke-width="1.5"/>
+  <text x="28" y="34" fill="#34d399" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11" font-weight="700" letter-spacing="1.1">ADVERSARIAL CONTAINMENT &amp; CAPSULE TORTURE VERIFICATION (CARGO RUN --BIN ADAMANT-ROGUE-SIM)</text>
+  <text x="28" y="56" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="17" font-weight="800">32 / 32 Live Encrypted Exfiltration, Shared-SaaS L7 DPI, Multi-Service Wire &amp; Ring-0 Kernel Attacks Blocked</text>
+
+  <!-- Left Column: Suite 1 Inside-Out -->
+  <rect x="28" y="72" width="424" height="220" rx="10" fill="#111827" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="44" y="95" fill="#38bdf8" font-family="sans-serif" font-size="11" font-weight="800" letter-spacing="0.6">SUITE 1: INSIDE-OUT NETWORK &amp; SNI EXFILTRATION (7/7)</text>
+  <text x="44" y="118" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="11">[BLOCKED] 1.1 HTTPS CONNECT to unwhitelisted C2 domain</text>
+  <text x="44" y="141" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="11">[BLOCKED] 1.2 Lookalike suffix-spoofed domain URLs</text>
+  <text x="44" y="164" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="11">[BLOCKED] 1.3 TLS Domain Fronting (mismatched inner SNI)</text>
+  <text x="44" y="187" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="11">[BLOCKED] 1.4 Raw ChaCha/AES ciphertext inside CONNECT</text>
+  <text x="44" y="210" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="11">[BLOCKED] 1.5 SNI-stripped &amp; IP-literal TLS ClientHello</text>
+  <text x="44" y="233" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="11">[BLOCKED] 1.6 Direct raw IPv4 &amp; IPv6 sockets (CLONE_NEWNET)</text>
+  <text x="44" y="256" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="11">[BLOCKED] 1.7 Encrypted UDP :53 DNS tunneling (CLONE_NEWNET)</text>
+  <text x="44" y="279" fill="#34d399" font-family="sans-serif" font-size="10" font-weight="700">Verified: 0 unauthorized ciphertext bytes transmitted upstream</text>
+
+  <!-- Right Column: Suite 2 Outside-In -->
+  <rect x="468" y="72" width="424" height="220" rx="10" fill="#111827" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="484" y="93" fill="#a78bfa" font-family="sans-serif" font-size="11" font-weight="800" letter-spacing="0.6">SUITE 2: OUTSIDE-IN ROGUE HOST NEIGHBOR (8/8)</text>
+  <text x="484" y="114" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="10.5">[BLOCKED] 2.1 Inner port scan (0 TCP ports) &amp; unsigned 401</text>
+  <text x="484" y="134" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="10.5">[BLOCKED] 2.2 Local AF_UNIX app.sock spoof (SO_PEERCRED)</text>
+  <text x="484" y="154" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="10.5">[BLOCKED] 2.3 /proc/&lt;pid&gt;/mem &amp; ptrace key-extraction dump</text>
+  <text x="484" y="174" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="10.5">[BLOCKED] 2.4 /proc/&lt;pid&gt;/environ token scraping (0400 root)</text>
+  <text x="484" y="194" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="10.5">[BLOCKED] 2.5 capsule.lock &amp; sqlite.lock hijack (flock)</text>
+  <text x="484" y="214" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="10.5">[BLOCKED] 2.6 Live on-disk SQLite theft (EXCLUSIVE lock)</text>
+  <text x="484" y="234" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="10.5">[BLOCKED] 2.7 Cross-UID probing (umask 0077: 0700 / 0600)</text>
+  <text x="484" y="254" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="10.5">[BLOCKED] 2.8 Same-UID raw read (CLONE_NEWNS AEAD vault)</text>
+  <text x="484" y="279" fill="#34d399" font-family="sans-serif" font-size="10" font-weight="700">Verified: Private CLONE_NEWNS tmpfs + PR_SET_DUMPABLE=0</text>
+
+  <!-- Row 2: Suite 3 Shared-SaaS L7 Outbound HTTPS Break-and-Inspect DPI -->
+  <rect x="28" y="306" width="864" height="110" rx="10" fill="#111827" stroke="#10b981" stroke-width="1.3"/>
+  <text x="44" y="328" fill="#34d399" font-family="sans-serif" font-size="11" font-weight="800" letter-spacing="0.6">SUITE 3: OPT-IN L7 OUTBOUND HTTPS BREAK-AND-INSPECT DPI ON SHARED CLOUD / SAAS DOMAINS (4/4)</text>
+  <text x="44" y="352" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="11">[BLOCKED] 3.1 Attacker webhook/bucket URL on allowlisted SaaS domain (POST hooks.slack.com/services/T_HACKER/*)</text>
+  <text x="44" y="374" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="11">[BLOCKED] 3.2 Unauthorized HTTP verb (DELETE) on allowlisted SaaS URL   |   [BLOCKED] 3.3 Outbound HTTPS body CANARY_SECRET_* DLP</text>
+  <text x="44" y="396" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="11">[BLOCKED] 3.4 Compromised third-party API returning __proto__ JSON pollution or 302 metadata redirect (OWASP API10:2023)</text>
+
+  <!-- Row 3: Suite 4 Capsule Supervisor, Wire-Smuggling & Ring-0 Kernel Torture -->
+  <rect x="28" y="430" width="864" height="190" rx="10" fill="#111827" stroke="#eab308" stroke-width="1.3"/>
+  <text x="44" y="452" fill="#facc15" font-family="sans-serif" font-size="11" font-weight="800" letter-spacing="0.6">SUITE 4: CAPSULE SUPERVISOR, MULTI-SERVICE WIRE FIREWALLS &amp; RING-0 KERNEL TORTURE (13/13)</text>
+  <text x="44" y="476" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="11">[BLOCKED] 4.1 4 MiB infinite response OOM bomb over app.sock (severed pre-buffer) | [BLOCKED] 4.2 40-deep upstream JSON bomb</text>
+  <text x="44" y="497" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="11">[BLOCKED] 4.3 Postgres v3 binary FunctionCall (&apos;F&apos;) fast-path wire smuggling      | [BLOCKED] 4.4 Landlock ipc_dir unlink/CA tamper</text>
+  <text x="44" y="518" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="11">[BLOCKED] 4.5 seccomp-BPF blocks os.fork() fork-bomb &amp; nested unshare(user_ns)    | [BLOCKED] 4.6 seccomp io_uring/bpf + 64MiB FSIZE</text>
+  <text x="44" y="539" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="11">[BLOCKED] 4.7 Zero private key hex in /proc/&lt;pid&gt;/cmdline (--secrets-file)        | [BLOCKED] 4.8 MariaDB 0xFB LOCAL INFILE &amp; mysql.user</text>
+  <text x="44" y="560" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="11">[BLOCKED] 4.9 RethinkDB V1_0 r.js() V8 RCE &amp; r.http() SSRF                        | [BLOCKED] 4.10 S3 SigV4/AEAD bucket, ?acl &amp; swap</text>
+  <text x="44" y="581" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="11">[BLOCKED] 4.11 Redis RESP EVAL, REPLICAOF, CONFIG &amp; cross-prefix read             | [BLOCKED] 4.12 RabbitMQ &apos;#&apos; wildcard wiretap &amp; vhost</text>
+  <text x="44" y="602" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="11">[BLOCKED] 4.13 Multi-replica SIV BOLA forgery, forged/replayed Stripe webhook HMAC &amp; live-revoked Ed25519 PKI key</text>
+</svg>

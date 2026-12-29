@@ -1,0 +1,15 @@
+# Rust build output
+/target/
+
+# Generated local audit report bundles & GitHub Pages build artifact
+/adamant-reports/
+/gh-pages-dist/
+
+# Ephemeral runtime databases, Unix sockets, and lockfiles
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.sock
+*.lock
+!/Cargo.lock

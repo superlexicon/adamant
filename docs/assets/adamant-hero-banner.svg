@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 236" width="920" height="236" role="img" aria-label="Adamant Zero-Compromise Hermetic API and Linux Host Security Platform">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#131129"/>
+    </linearGradient>
+    <linearGradient id="cyanAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="918" height="234" rx="16" fill="url(#heroBg)" stroke="#334155" stroke-width="1.5"/>
+  <rect x="28" y="24" width="864" height="3" rx="1.5" fill="url(#cyanAccent)"/>
+
+  <text x="32" y="54" fill="#38bdf8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">100% #![FORBID(UNSAFE_CODE)] RUST  &#x2022;  CONTRACT-DRIVEN ZERO-COMPROMISE SECURITY PLATFORM</text>
+  <text x="32" y="92" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="34" font-weight="900" letter-spacing="-0.6">ADAMANT</text>
+  <text x="218" y="90" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="500">Hermetic API Sandbox, Wire Firewall, Bare-Bones OS Provisioner &amp; Dual 100-Point Auditors</text>
+  <text x="32" y="116" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13">No longer condoning &quot;good enough&quot; security: Ed25519 signing, X25519+ChaCha20-Poly1305 envelopes, SQL AST firewalling, halt-free resilience &amp; Ring-0 Linux cages.</text>
+
+  <!-- 4 Pillar Cards -->
+  <rect x="32" y="136" width="206" height="78" rx="10" fill="#111827" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="46" y="156" fill="#38bdf8" font-family="sans-serif" font-size="10" font-weight="700" letter-spacing="0.7">STANDALONE API SCORE</text>
+  <text x="46" y="180" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="19" font-weight="800">127 Checks</text>
+  <text x="46" y="199" fill="#94a3b8" font-family="sans-serif" font-size="11">13 API Pillars &#x2022; SLSA, AI &amp; Cap</text>
+
+  <rect x="250" y="136" width="206" height="78" rx="10" fill="#111827" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="264" y="156" fill="#a78bfa" font-family="sans-serif" font-size="10" font-weight="700" letter-spacing="0.7">STANDALONE HOST SCORE</text>
+  <text x="264" y="180" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="19" font-weight="800">88 Checks</text>
+  <text x="264" y="199" fill="#94a3b8" font-family="sans-serif" font-size="11">10 Linux Pillars &#x2022; Cloud &amp; KSPP</text>
+
+  <rect x="468" y="136" width="206" height="78" rx="10" fill="#111827" stroke="#059669" stroke-width="1.2"/>
+  <text x="482" y="156" fill="#34d399" font-family="sans-serif" font-size="10" font-weight="700" letter-spacing="0.7">ADAMANT-CAPSULE CAGE</text>
+  <text x="482" y="180" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="19" font-weight="800">32 / 32 Blocked</text>
+  <text x="482" y="199" fill="#94a3b8" font-family="sans-serif" font-size="11">SQL/ReQL/Redis/AMQP/S3/L7</text>
+
+  <rect x="686" y="136" width="202" height="78" rx="10" fill="#111827" stroke="#eab308" stroke-width="1.2"/>
+  <text x="700" y="156" fill="#facc15" font-family="sans-serif" font-size="10" font-weight="700" letter-spacing="0.7">SCAFFOLD &amp; STRIP</text>
+  <text x="700" y="180" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="19" font-weight="800">8 Languages</text>
+  <text x="700" y="199" fill="#94a3b8" font-family="sans-serif" font-size="11">Rust &#x2022; Go &#x2022; TS &#x2022; Py &#x2022; JVM &#x2022; .NET+</text>
+</svg>
